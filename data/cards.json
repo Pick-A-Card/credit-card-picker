@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-16",
+  "updated": "2026-12-16",
   "currencies": {
     "cash": {
       "name": "Cash back",
@@ -142,6 +142,14 @@
               "utilities"
             ],
             "rate": 5
+          },
+          "2027-Q1": {
+            "cats": [
+              "groceries",
+              "home_improvement",
+              "department"
+            ],
+            "rate": 5
           }
         }
       },
@@ -152,7 +160,7 @@
       "type": "credit",
       "annualFee": 0,
       "foreignFee": 0,
-      "verified": "2026-10-13"
+      "verified": "2026-12-16"
     },
     {
       "presetId": "freedom_flex",
@@ -1363,12 +1371,12 @@
         }
       ],
       "benefits": [],
-      "version": "2026-10-01",
+      "version": "2026-12-16",
       "changelog": [],
-      "issuer": "Capital One",
+      "issuer": "Barclays",
       "type": "credit",
       "annualFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2026-12-16"
     },
     {
       "type": "credit",
@@ -1510,14 +1518,14 @@
           "cats": [
             "m:lyft"
           ],
-          "rate": 2,
+          "rate": 5,
           "until": "2027-09-30",
-          "label": "Lyft rides (Chase × Lyft, through Sept 2027)"
+          "label": "Lyft rides in the Lyft app (5% total, through Sept 2027)"
         }
       ],
       "benefits": [],
       "changelog": [],
-      "version": "2026-10-28",
+      "version": "2026-12-16",
       "presetId": "ink_cash",
       "issuer": "Chase",
       "name": "Chase Ink Business Cash",
@@ -1528,7 +1536,7 @@
       "base": 1,
       "annualFee": 0,
       "foreignFee": 3,
-      "verified": "2026-10-28"
+      "verified": "2026-12-16"
     },
     {
       "type": "credit",
@@ -1537,14 +1545,14 @@
           "cats": [
             "m:lyft"
           ],
-          "rate": 2,
+          "rate": 5,
           "until": "2027-09-30",
-          "label": "Lyft rides (Chase × Lyft, through Sept 2027)"
+          "label": "Lyft rides in the Lyft app (5% total, through Sept 2027)"
         }
       ],
       "benefits": [],
       "changelog": [],
-      "version": "2026-10-13",
+      "version": "2026-12-16",
       "presetId": "ink_unlimited",
       "issuer": "Chase",
       "name": "Chase Ink Business Unlimited",
@@ -1555,7 +1563,7 @@
       "base": 1.5,
       "annualFee": 0,
       "foreignFee": 3,
-      "verified": "2026-10-28"
+      "verified": "2026-12-16"
     },
     {
       "type": "credit",
@@ -1614,7 +1622,12 @@
       "rules": [
         {
           "cats": [
-            "m:united_airlines",
+            "m:united_airlines"
+          ],
+          "rate": 3
+        },
+        {
+          "cats": [
             "dining",
             "hotels"
           ],
@@ -1644,7 +1657,7 @@
         }
       ],
       "changelog": [],
-      "version": "2026-10-13",
+      "version": "2026-12-16",
       "presetId": "united_explorer",
       "issuer": "Chase",
       "name": "United Explorer Card",
@@ -1655,7 +1668,7 @@
       "base": 1,
       "annualFee": 150,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2026-12-16"
     },
     {
       "type": "credit",
@@ -2572,9 +2585,14 @@
           "cats": [
             "m:american_airlines",
             "dining",
-            "gas"
+            "gas",
+            "ev_charging",
+            "streaming",
+            "rideshare",
+            "transit"
           ],
-          "rate": 2
+          "rate": 2,
+          "label": "American Airlines, dining, gas & EV charging, streaming, rides & rails"
         }
       ],
       "benefits": [
@@ -2583,15 +2601,38 @@
           "cats": [
             "m:american_airlines"
           ]
+        },
+        {
+          "text": "Up to $100 a year in American Airlines inflight purchase credits (food, drinks, Wi-Fi)",
+          "cats": [
+            "airfare"
+          ]
+        },
+        {
+          "text": "Up to $120 Global Entry / TSA PreCheck credit every 4 years",
+          "cats": [
+            "travel_other"
+          ]
+        },
+        {
+          "text": "Trip delay, trip cancellation/interruption and car rental coverage",
+          "cats": [
+            "airfare",
+            "car_rental"
+          ]
         }
       ],
       "changelog": [
         {
           "date": "2026-11-16",
           "text": "Card refreshed Oct 27, 2026: the annual fee rises from $99 to $150 (existing cardholders pay it at their first renewal after Jan 24, 2027)."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Refresh takes effect Jan 24, 2027 (now for new cardholders): 2x also on streaming, rideshare/taxis/transit and EV charging; 3x on AAdvantage Hotels and Cars bookings. Adds a $100/yr inflight credit (replacing the 25% inflight discount), a Global Entry/TSA PreCheck credit and travel protections."
         }
       ],
-      "version": "2026-11-16",
+      "version": "2026-12-16",
       "presetId": "aa_platinum_select",
       "issuer": "Citi",
       "name": "Citi AAdvantage Platinum Select",
@@ -2602,7 +2643,7 @@
       "base": 1,
       "annualFee": 150,
       "foreignFee": 0,
-      "verified": "2026-11-16"
+      "verified": "2026-12-16"
     },
     {
       "type": "credit",
@@ -3156,15 +3197,29 @@
             "m:apple_store"
           ],
           "rate": 3
+        },
+        {
+          "cats": [
+            "m:uber",
+            "m:uber_eats",
+            "m:walgreens",
+            "m:exxon",
+            "m:mobil"
+          ],
+          "rate": 3,
+          "label": "3% partners with Apple Pay"
         }
       ],
       "benefits": [
         {
           "text": "2% when paying with Apple Pay (iPhone/Apple Watch only)"
+        },
+        {
+          "text": "3% with Apple Pay also at Nike, Hertz, Booking.com, Ace Hardware and ChargePoint"
         }
       ],
       "changelog": [],
-      "version": "2026-10-13",
+      "version": "2026-12-16",
       "presetId": "apple_card",
       "issuer": "Apple",
       "name": "Apple Card",
@@ -3175,7 +3230,7 @@
       "base": 1,
       "annualFee": 0,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2026-12-16"
     },
     {
       "type": "credit",
@@ -3214,7 +3269,7 @@
         }
       ],
       "changelog": [],
-      "version": "2026-10-13",
+      "version": "2026-12-16",
       "presetId": "fidelity_visa",
       "issuer": "Fidelity (Elan)",
       "name": "Fidelity Rewards Visa",
@@ -3224,8 +3279,8 @@
       "color": "#368727",
       "base": 2,
       "annualFee": 0,
-      "foreignFee": 1,
-      "verified": "2026-10-28"
+      "foreignFee": 0,
+      "verified": "2026-12-16"
     },
     {
       "type": "credit",
@@ -3268,13 +3323,14 @@
             "amount": 1000,
             "period": "month"
           },
-          "label": "Your chosen category this month (pick it in the PayPal app)",
+          "label": "Your chosen category this month: restaurants, groceries, fuel, apparel, or rideshare & transit",
           "choiceOptions": [
             "dining",
             "groceries",
             "gas",
             "department",
-            "drugstore"
+            "rideshare",
+            "transit"
           ]
         }
       ],
@@ -3284,7 +3340,7 @@
         }
       ],
       "changelog": [],
-      "version": "2026-10-13",
+      "version": "2026-12-16",
       "presetId": "paypal_debit",
       "issuer": "PayPal",
       "name": "PayPal Debit Mastercard",
@@ -3294,7 +3350,7 @@
       "color": "#0070ba",
       "base": 0,
       "annualFee": 0,
-      "verified": "2026-10-13"
+      "verified": "2026-12-16"
     },
     {
       "type": "debit",
@@ -3375,6 +3431,14 @@
           ],
           "rate": 5,
           "label": "Booked through Chase Travel"
+        },
+        {
+          "cats": [
+            "m:lyft"
+          ],
+          "rate": 5,
+          "until": "2027-09-30",
+          "label": "Lyft rides in the Lyft app (5% total, through Sept 2027)"
         }
       ],
       "benefits": [
@@ -3383,7 +3447,7 @@
         }
       ],
       "changelog": [],
-      "version": "2026-10-28",
+      "version": "2026-12-16",
       "presetId": "ink_premier",
       "issuer": "Chase",
       "name": "Chase Ink Business Premier",
@@ -3394,7 +3458,7 @@
       "base": 2,
       "annualFee": 195,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2026-12-16"
     },
     {
       "type": "credit",
@@ -3431,8 +3495,13 @@
           "text": "No rewards; built for 0% intro APR / balance transfers"
         }
       ],
-      "changelog": [],
-      "version": "2026-10-28",
+      "changelog": [
+        {
+          "date": "2026-12-16",
+          "text": "Closed to new applicants in early 2026 and replaced by the relaunched Chase Slate. Existing cardholders keep their cards."
+        }
+      ],
+      "version": "2026-12-16",
       "presetId": "slate_edge",
       "issuer": "Chase",
       "name": "Chase Slate Edge",
@@ -3443,7 +3512,8 @@
       "base": 0,
       "annualFee": 0,
       "foreignFee": 3,
-      "verified": "2026-10-28"
+      "verified": "2026-12-16",
+      "discontinued": "2026-02-01"
     },
     {
       "type": "credit",
@@ -3665,6 +3735,12 @@
           "cats": [
             "m:ihg"
           ]
+        },
+        {
+          "text": "4th reward night free on award stays of 4+ nights, after $5,000 spend in a calendar year",
+          "cats": [
+            "m:ihg"
+          ]
         }
       ],
       "changelog": [
@@ -3675,9 +3751,13 @@
         {
           "date": "2026-11-16",
           "text": "Renamed the IHG One Rewards Credit Card in the Oct 2026 refresh. Adds automatic Silver Elite status and 5 Elite Night Credits a year."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "The fourth-night-free benefit on award stays now needs $5,000 in card spending in a calendar year."
         }
       ],
-      "version": "2026-11-16",
+      "version": "2026-12-16",
       "presetId": "ihg_traveler",
       "issuer": "Chase",
       "name": "IHG One Rewards Credit Card",
@@ -3688,7 +3768,7 @@
       "base": 2,
       "annualFee": 0,
       "foreignFee": 0,
-      "verified": "2026-11-16"
+      "verified": "2026-12-16"
     },
     {
       "type": "credit",
@@ -4065,9 +4145,18 @@
           "label": "Flights & prepaid hotels via Amex Travel"
         }
       ],
-      "benefits": [],
-      "changelog": [],
-      "version": "2026-10-28",
+      "benefits": [
+        {
+          "text": "From Feb 17, 2027: 4x on advertising only when bought directly from Meta, Google, Amazon, Microsoft, GoDaddy or Yelp; 4x on wireless only at named carriers"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-16",
+          "text": "From Feb 17, 2027, the 4x advertising category counts only ads bought directly from Meta, Google, Amazon, Microsoft, GoDaddy or Yelp, and 4x wireless counts only at named carriers. Other categories and the $150k cap are unchanged."
+        }
+      ],
+      "version": "2026-12-16",
       "presetId": "amex_business_gold",
       "issuer": "American Express",
       "name": "Amex Business Gold",
@@ -4078,7 +4167,7 @@
       "base": 1,
       "annualFee": 375,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2026-12-16"
     },
     {
       "type": "credit",
@@ -4298,9 +4387,8 @@
           "label": "Your self-select category",
           "choiceOptions": [
             "fitness",
-            "entertainment",
             "streaming",
-            "drugstore"
+            "entertainment"
           ]
         },
         {
@@ -4320,7 +4408,7 @@
         }
       ],
       "changelog": [],
-      "version": "2026-10-28",
+      "version": "2026-12-16",
       "presetId": "citi_strata",
       "issuer": "Citi",
       "name": "Citi Strata",
@@ -4331,7 +4419,7 @@
       "base": 1,
       "annualFee": 0,
       "foreignFee": 3,
-      "verified": "2026-10-28"
+      "verified": "2026-12-16"
     },
     {
       "type": "credit",
@@ -4837,10 +4925,18 @@
               "utilities"
             ],
             "rate": 5
+          },
+          "2027-Q1": {
+            "cats": [
+              "groceries",
+              "home_improvement",
+              "department"
+            ],
+            "rate": 5
           }
         }
       },
-      "verified": "2026-10-28"
+      "verified": "2026-12-16"
     },
     {
       "type": "credit",
@@ -5069,8 +5165,13 @@
         }
       ],
       "benefits": [],
-      "changelog": [],
-      "version": "2026-10-28",
+      "changelog": [
+        {
+          "date": "2026-12-16",
+          "text": "Bilt Cash now expires 12 months after it is earned (from Oct 27, 2026). The 4% Bilt Cash earn ends for cards applied for after Dec 31, 2026. Points earn rates are unchanged."
+        }
+      ],
+      "version": "2026-12-16",
       "presetId": "bilt_blue",
       "issuer": "Bilt (Cardless)",
       "name": "Bilt Blue Card",
@@ -5081,7 +5182,7 @@
       "base": 1,
       "annualFee": 0,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2026-12-16"
     },
     {
       "type": "credit",
@@ -5111,9 +5212,21 @@
           "label": "Rent / mortgage via Bilt (up to 1.25x)"
         }
       ],
-      "benefits": [],
-      "changelog": [],
-      "version": "2026-10-28",
+      "benefits": [
+        {
+          "text": "$100 a year in Bilt Cash at each account anniversary (replaces the $100 hotel credit from Jan 15, 2027)",
+          "cats": [
+            "hotels"
+          ]
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-16",
+          "text": "From Jan 15, 2027 the $100 annual hotel credit becomes $100 in Bilt Cash each year at your account anniversary (you can opt out). Bilt Cash now expires 12 months after it is earned (from Oct 27, 2026). The 4% Bilt Cash earn ends for cards applied for after Dec 31, 2026. Points earn rates are unchanged."
+        }
+      ],
+      "version": "2026-12-16",
       "presetId": "bilt_obsidian",
       "issuer": "Bilt (Cardless)",
       "name": "Bilt Obsidian Card",
@@ -5124,7 +5237,7 @@
       "base": 1,
       "annualFee": 95,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2026-12-16"
     },
     {
       "type": "credit",
@@ -5137,9 +5250,21 @@
           "label": "Rent / mortgage via Bilt (up to 1.25x)"
         }
       ],
-      "benefits": [],
-      "changelog": [],
-      "version": "2026-10-28",
+      "benefits": [
+        {
+          "text": "$600 a year in Bilt Cash at each account anniversary (replaces the $200 Bilt Cash and $400 hotel credits in 2027)",
+          "cats": [
+            "hotels"
+          ]
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-16",
+          "text": "In 2027 the $200 Bilt Cash and $400 hotel credits merge into one $600 Bilt Cash credit paid at your account anniversary (you can opt out). Bilt Cash now expires 12 months after it is earned (from Oct 27, 2026). The 4% Bilt Cash earn ends for cards applied for after Dec 31, 2026. Points earn rates are unchanged."
+        }
+      ],
+      "version": "2026-12-16",
       "presetId": "bilt_palladium",
       "issuer": "Bilt (Cardless)",
       "name": "Bilt Palladium Card",
@@ -5150,7 +5275,7 @@
       "base": 2,
       "annualFee": 495,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2026-12-16"
     },
     {
       "type": "credit",
@@ -5475,7 +5600,7 @@
           "text": "American Express's Lowe's partnership is ending; the card is being replaced by a Synchrony-issued Lowe's card."
         }
       ],
-      "version": "2026-11-16",
+      "version": "2026-12-16",
       "presetId": "lowes_business_amex",
       "issuer": "American Express",
       "name": "Lowe's Business Rewards Card (Amex)",
@@ -5486,8 +5611,8 @@
       "base": 1,
       "annualFee": 0,
       "foreignFee": 2.7,
-      "discontinued": "2026-04-01",
-      "verified": "2026-11-16"
+      "discontinued": "2026-04-09",
+      "verified": "2026-12-16"
     },
     {
       "type": "credit",
@@ -5775,10 +5900,16 @@
           "cats": [
             "travel_other"
           ]
+        },
+        {
+          "text": "$100 annual airline statement credit (after $100 in eligible airline purchases)",
+          "cats": [
+            "airfare"
+          ]
         }
       ],
       "changelog": [],
-      "version": "2026-11-16",
+      "version": "2026-12-16",
       "presetId": "nfcu_flagship_premier",
       "issuer": "Navy Federal",
       "name": "Navy Federal Flagship Premier Visa Signature",
@@ -5789,7 +5920,7 @@
       "base": 1,
       "annualFee": 95,
       "foreignFee": 0,
-      "verified": "2026-11-16"
+      "verified": "2026-12-16"
     }
   ]
 }
