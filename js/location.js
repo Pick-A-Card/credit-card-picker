@@ -80,6 +80,7 @@ export function photonToTags(feature) {
   const p = feature.properties || {};
   const tags = { name: p.name };
   if (p.osm_key && p.osm_value) tags[p.osm_key] = p.osm_value;
+  if (p.street) tags['addr:street'] = p.street;
   const [lon, lat] = feature.geometry?.coordinates || [];
   return { tags, lat, lon };
 }
@@ -197,19 +198,58 @@ export function classifyTags(tags) {
   return { name: label || '(unnamed)', cats, networks: merchant?.networks, merchant: merchant?.name };
 }
 
+// What kind of place a map entry is, to tell apart places that share a name.
+const KIND_NAMES = {
+  fuel: 'gas station', charging_station: 'EV charging', convenience: 'store', supermarket: 'grocery store',
+  grocery: 'grocery store', restaurant: 'restaurant', fast_food: 'restaurant', cafe: 'café', bar: 'bar',
+  pub: 'bar', ice_cream: 'ice cream', pharmacy: 'pharmacy', chemist: 'pharmacy', car_rental: 'car rental',
+  car_wash: 'car wash', hotel: 'hotel', motel: 'motel', fitness_centre: 'gym', terminal: 'airport terminal',
+};
+
+export function placeKind(tags) {
+  for (const k of ['amenity', 'shop', 'tourism', 'leisure', 'aeroway']) {
+    const v = tags[k];
+    if (!v) continue;
+    return KIND_NAMES[v] || (k === 'shop' ? 'store' : v.replace(/_/g, ' '));
+  }
+  return '';
+}
+
+/** Places that share a name get their kind ("Turkey Hill gas station"), then their street. */
+function nameApart(places) {
+  const groups = () => {
+    const m = new Map();
+    for (const p of places) m.set(p.name.toLowerCase(), [...(m.get(p.name.toLowerCase()) || []), p]);
+    return [...m.values()].filter((g) => g.length > 1);
+  };
+  for (const group of groups()) {
+    if (new Set(group.map((p) => p.kind)).size < 2) continue;
+    for (const p of group) {
+      if (p.kind && !p.name.toLowerCase().includes(p.kind)) p.name = `${p.name} ${p.kind}`;
+    }
+  }
+  for (const group of groups()) {
+    for (const p of group) if (p.street) p.name = `${p.name} on ${p.street}`;
+  }
+  return places.map(({ kind, street, ...p }) => p);
+}
+
 export function toPlaces(raw, lat, lon) {
-  const seen = new Set();
-  const places = [];
+  const found = [];
   for (const { tags, lat: plat, lon: plon } of raw) {
     if (plat == null || plon == null) continue;
     const p = classifyTags(tags);
     if (p.name === '(unnamed)' && p.cats[0] === 'other') continue;
-    const dedupe = `${p.name}|${p.cats.join()}`;
-    if (seen.has(dedupe)) continue;
-    seen.add(dedupe);
-    places.push({ ...p, lat: plat, lon: plon, distance: Math.round(distanceM(lat, lon, plat, plon)) });
+    found.push({ ...p, kind: placeKind(tags), street: tags['addr:street'] || '', lat: plat, lon: plon, distance: Math.round(distanceM(lat, lon, plat, plon)) });
   }
-  return places.sort((a, b) => a.distance - b.distance).slice(0, 12);
+  found.sort((a, b) => a.distance - b.distance);
+  // The map often lists one place twice (as a point and as its building): keep the nearer.
+  const places = [];
+  for (const p of found) {
+    const same = (q) => q.name === p.name && q.kind === p.kind && q.cats.join() === p.cats.join() && distanceM(q.lat, q.lon, p.lat, p.lon) < 60;
+    if (!places.some(same)) places.push(p);
+  }
+  return nameApart(places.slice(0, 12));
 }
 
 /** @returns {Promise<{ places, source }>} or throws LookupError with an accurate reason. */

@@ -13,6 +13,24 @@ test('Photon results become classified places, nearest first', () => {
   assert.ok(places[1].cats.includes('dining'));
 });
 
+test('places that share a name say which is which', () => {
+  const at = (tags, dLat = 0) => ({ tags, lat: 40.0001 + dLat, lon: -76.0 });
+  const names = (raw) => toPlaces(raw, 40, -76).map((p) => p.name).sort();
+  // A store and a gas station of the same brand.
+  assert.deepEqual(names([
+    at({ name: 'Turkey Hill', amenity: 'fuel' }),
+    at({ name: 'Turkey Hill', shop: 'convenience' }),
+    at({ name: 'CVS Pharmacy', amenity: 'pharmacy' }),
+  ]), ['CVS Pharmacy', 'Turkey Hill gas station', 'Turkey Hill store']);
+  // Two of the same kind: tell them apart by street.
+  assert.deepEqual(names([
+    at({ name: 'Shell', amenity: 'fuel', 'addr:street': 'Main Street' }),
+    at({ name: 'Shell', amenity: 'fuel', 'addr:street': 'Oak Avenue' }, 0.001),
+  ]), ['Shell on Main Street', 'Shell on Oak Avenue']);
+  // One place listed twice (point and building) still shows once, with its plain name.
+  assert.deepEqual(names([at({ name: 'Wawa', amenity: 'fuel' }), at({ name: 'Wawa', amenity: 'fuel' }, 0.0001)]), ['Wawa']);
+});
+
 test('error messages say what actually happened', () => {
   const down = [{ name: 'Photon', error: 'server error 500' }, { name: 'Overpass', error: 'no answer within 10 s' }];
   assert.match(explainFailure({ online: false, internet: false, attempts: down, radius: 120 }).message, /offline/);
