@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-16",
+  "updated": "2027-01-01",
   "currencies": {
     "cash": {
       "name": "Cash back",
@@ -153,14 +153,26 @@
           }
         }
       },
-      "benefits": [],
-      "version": "2026-10-01",
-      "changelog": [],
+      "benefits": [
+        {
+          "text": "Once your account moves to Capital One: 5% on hotels, vacation rentals and rental cars booked through Capital One Travel",
+          "cats": [
+            "m:capital_one_travel_portal"
+          ]
+        }
+      ],
+      "version": "2027-01-01",
+      "changelog": [
+        {
+          "date": "2027-01-01",
+          "text": "Discover card accounts are moving to Capital One in waves (the next is Jan 18, 2027). Once yours moves, you also earn 5% on hotels, vacation rentals and rental cars booked through Capital One Travel. Other rates stay the same."
+        }
+      ],
       "issuer": "Discover",
       "type": "credit",
       "annualFee": 0,
       "foreignFee": 0,
-      "verified": "2026-12-16"
+      "verified": "2027-01-01"
     },
     {
       "presetId": "freedom_flex",
@@ -223,6 +235,15 @@
               "streaming"
             ],
             "rate": 5
+          },
+          "2027-Q2": {
+            "cats": [
+              "gas",
+              "ev_charging",
+              "transit",
+              "entertainment"
+            ],
+            "rate": 5
           }
         }
       },
@@ -237,14 +258,14 @@
           ]
         },
         {
-          "text": "Complimentary DashPass (activate with DoorDash)",
+          "text": "6 months of free DashPass if you activate for the first time by Dec 31, 2029 (then auto-renews at the paid rate)",
           "cats": [
             "m:doordash",
             "dining"
           ]
         }
       ],
-      "version": "2026-10-16",
+      "version": "2027-01-01",
       "changelog": [
         {
           "date": "2026-10-13",
@@ -259,7 +280,7 @@
       "type": "credit",
       "annualFee": 0,
       "foreignFee": 0,
-      "verified": "2026-10-13"
+      "verified": "2027-01-01"
     },
     {
       "presetId": "freedom_unlimited",
@@ -309,14 +330,14 @@
           ]
         },
         {
-          "text": "Complimentary DashPass (activate with DoorDash)",
+          "text": "6 months of free DashPass if you activate for the first time by Dec 31, 2029 (then auto-renews at the paid rate)",
           "cats": [
             "m:doordash",
             "dining"
           ]
         }
       ],
-      "version": "2026-10-13",
+      "version": "2027-01-01",
       "changelog": [
         {
           "date": "2026-10-13",
@@ -327,7 +348,7 @@
       "type": "credit",
       "annualFee": 0,
       "foreignFee": 3,
-      "verified": "2026-10-13"
+      "verified": "2027-01-01"
     },
     {
       "presetId": "sapphire_preferred",
@@ -525,16 +546,9 @@
           "cats": [
             "hotels"
           ]
-        },
-        {
-          "text": "One-time 2026 credit: up to $250 on prepaid Chase Travel stays with select brands (IHG, Omni, Virgin, Montage and more)",
-          "cats": [
-            "hotels",
-            "m:chase_travel_portal"
-          ]
         }
       ],
-      "version": "2026-11-16",
+      "version": "2027-01-01",
       "changelog": [
         {
           "date": "2026-10-13",
@@ -547,13 +561,17 @@
         {
           "date": "2026-11-16",
           "text": "DoorDash perk upgraded on Oct 1, 2026: a $15/month DoorDash credit usable on any eligible order (was $5, restaurants only), plus DashPass."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "The one-time $250 Chase Travel hotel credit for 2026 ended on Dec 31, 2026."
         }
       ],
       "issuer": "Chase",
       "type": "credit",
       "annualFee": 795,
       "foreignFee": 0,
-      "verified": "2026-11-16"
+      "verified": "2027-01-01"
     },
     {
       "presetId": "amex_gold",
@@ -695,15 +713,21 @@
           "cats": [
             "car_rental"
           ]
+        },
+        {
+          "text": "Up to $10/month Disney streaming credit (Disney+, Hulu, ESPN+; enrollment required)",
+          "cats": [
+            "streaming"
+          ]
         }
       ],
-      "version": "2026-10-01",
+      "version": "2027-01-01",
       "changelog": [],
       "issuer": "American Express",
       "type": "credit",
       "annualFee": 95,
       "foreignFee": 2.7,
-      "verified": "2026-10-16"
+      "verified": "2027-01-01"
     },
     {
       "presetId": "amex_bce",
@@ -911,8 +935,16 @@
           "label": "Hotels & rental cars via Capital One Travel"
         }
       ],
-      "benefits": [],
-      "version": "2026-10-13",
+      "benefits": [
+        {
+          "text": "If Capital One moved your card to the Discover network: 3% on groceries and gas. Edit the card if that's you.",
+          "cats": [
+            "groceries",
+            "gas"
+          ]
+        }
+      ],
+      "version": "2027-01-01",
       "changelog": [
         {
           "date": "2026-10-13",
@@ -923,7 +955,7 @@
       "type": "credit",
       "annualFee": 0,
       "foreignFee": 0,
-      "verified": "2026-10-16"
+      "verified": "2027-01-01"
     },
     {
       "presetId": "venture_x",
@@ -1129,7 +1161,7 @@
             "utilities",
             "fitness",
             "department",
-            "home_improvement",
+            "electronics",
             "entertainment",
             "streaming",
             "transit",
@@ -1151,7 +1183,7 @@
             "utilities",
             "fitness",
             "department",
-            "home_improvement",
+            "electronics",
             "entertainment",
             "streaming",
             "transit",
@@ -1173,13 +1205,13 @@
         }
       ],
       "benefits": [],
-      "version": "2026-10-16",
+      "version": "2027-01-01",
       "changelog": [],
       "issuer": "U.S. Bank",
       "type": "credit",
       "annualFee": 0,
       "foreignFee": 3,
-      "verified": "2026-10-16"
+      "verified": "2027-01-01"
     },
     {
       "presetId": "costco_citi",
@@ -1216,7 +1248,11 @@
         },
         {
           "cats": [
-            "@travel",
+            "airfare",
+            "hotels",
+            "car_rental",
+            "rideshare",
+            "travel_other",
             "dining"
           ],
           "rate": 3
@@ -1229,7 +1265,7 @@
         }
       ],
       "benefits": [],
-      "version": "2026-10-16",
+      "version": "2027-01-01",
       "changelog": [
         {
           "date": "2026-10-16",
@@ -1240,7 +1276,7 @@
       "type": "credit",
       "annualFee": 0,
       "foreignFee": 0,
-      "verified": "2026-10-16"
+      "verified": "2027-01-01"
     },
     {
       "presetId": "prime_visa",
@@ -1388,13 +1424,6 @@
           "rate": 2,
           "until": "2027-09-30",
           "label": "Lyft rides (Chase × Lyft, through Sept 2027)"
-        },
-        {
-          "cats": [
-            "m:chase_travel_portal"
-          ],
-          "rate": 5,
-          "label": "Booked through Chase Travel"
         }
       ],
       "benefits": [
@@ -1407,7 +1436,7 @@
         }
       ],
       "changelog": [],
-      "version": "2026-10-13",
+      "version": "2027-01-01",
       "presetId": "chase_freedom_legacy",
       "issuer": "Chase",
       "name": "Chase Freedom (Visa, legacy)",
@@ -1439,10 +1468,19 @@
               "streaming"
             ],
             "rate": 5
+          },
+          "2027-Q2": {
+            "cats": [
+              "gas",
+              "ev_charging",
+              "transit",
+              "entertainment"
+            ],
+            "rate": 5
           }
         }
       },
-      "verified": "2026-10-13"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -1691,14 +1729,31 @@
           }
         }
       ],
-      "benefits": [],
+      "benefits": [
+        {
+          "text": "Free first checked bag on Southwest",
+          "cats": [
+            "m:southwest"
+          ]
+        },
+        {
+          "text": "Earns 1 Tier Qualifying Point per $1 spent toward Southwest status",
+          "cats": [
+            "m:southwest"
+          ]
+        }
+      ],
       "changelog": [
         {
           "date": "2026-10-28",
           "text": "Updated to the current earning rates: 2x on Southwest, 2x on gas and groceries (first $5,000 a year)."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "From Jan 1, 2027, every $1 spent earns 1 Tier Qualifying Point toward Southwest status. Welcome, referral and other card bonus points no longer count toward Companion Pass (welcome bonuses are exempt if you applied by mid-December 2026)."
         }
       ],
-      "version": "2026-10-28.1",
+      "version": "2027-01-01",
       "presetId": "southwest_plus",
       "issuer": "Chase",
       "name": "Southwest Rapid Rewards Plus",
@@ -1708,8 +1763,8 @@
       "color": "#304cb2",
       "base": 1,
       "annualFee": 99,
-      "foreignFee": 3,
-      "verified": "2026-10-28"
+      "foreignFee": 0,
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -1728,14 +1783,31 @@
           "rate": 2
         }
       ],
-      "benefits": [],
+      "benefits": [
+        {
+          "text": "Free first checked bag on Southwest",
+          "cats": [
+            "m:southwest"
+          ]
+        },
+        {
+          "text": "Earns 1 Tier Qualifying Point per $1 spent toward Southwest status",
+          "cats": [
+            "m:southwest"
+          ]
+        }
+      ],
       "changelog": [
         {
           "date": "2026-10-28",
           "text": "Updated to the current earning rates: 4x on Southwest, 2x on gas and dining."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "From Jan 1, 2027, every $1 spent earns 1 Tier Qualifying Point toward Southwest status. Welcome, referral and other card bonus points no longer count toward Companion Pass (welcome bonuses are exempt if you applied by mid-December 2026)."
         }
       ],
-      "version": "2026-10-28.1",
+      "version": "2027-01-01",
       "presetId": "southwest_priority",
       "issuer": "Chase",
       "name": "Southwest Rapid Rewards Priority",
@@ -1746,7 +1818,7 @@
       "base": 1,
       "annualFee": 229,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -1861,14 +1933,45 @@
           "label": "Through Dec 31, 2026"
         }
       ],
-      "benefits": [],
+      "benefits": [
+        {
+          "text": "4th reward night free on award stays of 4+ nights",
+          "cats": [
+            "m:ihg"
+          ]
+        },
+        {
+          "text": "Anniversary free night each year (up to 50,000 points from 2027)",
+          "cats": [
+            "m:ihg"
+          ]
+        },
+        {
+          "text": "$25 IHG food and beverage reward each quarter",
+          "cats": [
+            "m:ihg"
+          ]
+        },
+        {
+          "text": "$100 airline credit after $250 spent directly with airlines, once in 2027 (ends Dec 31, 2027)",
+          "cats": [
+            "airfare"
+          ]
+        },
+        {
+          "text": "Automatic IHG Gold Elite status (earlier cardholders keep Platinum through Dec 31, 2027)",
+          "cats": [
+            "m:ihg"
+          ]
+        }
+      ],
       "changelog": [
         {
           "date": "2026-10-28",
           "text": "IHG card refresh (Oct 2026): annual fee rises to $150 (existing cardholders at their 2027 renewal). Now 5x on flights booked with the airline, car rentals, dining, groceries and gas. 5x on other travel ends Dec 31, 2026."
         }
       ],
-      "version": "2026-10-28.1",
+      "version": "2027-01-01",
       "presetId": "ihg_premier",
       "issuer": "Chase",
       "name": "IHG One Rewards Premier",
@@ -1879,7 +1982,7 @@
       "base": 3,
       "annualFee": 150,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -1930,7 +2033,7 @@
           ]
         },
         {
-          "text": "Up to $300 twice a year Lodging Credit on prepaid Fine Hotels + Resorts, The Hotel Collection or Airbnb Luxe stays via Amex Travel (FHR stays need 2+ nights from Jan 1, 2027)",
+          "text": "Up to $300 twice a year Lodging Credit on prepaid Fine Hotels + Resorts, The Hotel Collection or Airbnb Luxe stays via Amex Travel (FHR stays need 2+ nights)",
           "cats": [
             "hotels",
             "m:amex_travel_portal"
@@ -1961,7 +2064,7 @@
           "text": "The $300 semi-annual hotel credit is now a Lodging Credit that also covers Airbnb Luxe; Fine Hotels + Resorts stays need 2 nights from Jan 1, 2027. New Airbnb Experiences credit."
         }
       ],
-      "version": "2026-11-16",
+      "version": "2027-01-01",
       "presetId": "amex_platinum",
       "issuer": "American Express",
       "name": "Amex Platinum",
@@ -1972,7 +2075,7 @@
       "base": 1,
       "annualFee": 895,
       "foreignFee": 0,
-      "verified": "2026-11-16"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -2351,10 +2454,16 @@
           "cats": [
             "m:marriott"
           ]
+        },
+        {
+          "text": "Up to $300/yr dining credit ($25/month) at restaurants worldwide",
+          "cats": [
+            "dining"
+          ]
         }
       ],
       "changelog": [],
-      "version": "2026-10-13",
+      "version": "2027-01-01",
       "presetId": "marriott_brilliant",
       "issuer": "American Express",
       "name": "Marriott Bonvoy Brilliant American Express",
@@ -2365,7 +2474,7 @@
       "base": 2,
       "annualFee": 650,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -2444,6 +2553,24 @@
           "cats": [
             "m:delta"
           ]
+        },
+        {
+          "text": "Up to $10/month rideshare credit (enrollment required)",
+          "cats": [
+            "rideshare"
+          ]
+        },
+        {
+          "text": "Up to $10/month Resy dining credit (enrollment required)",
+          "cats": [
+            "dining"
+          ]
+        },
+        {
+          "text": "Up to $150/yr credit on Delta Stays bookings",
+          "cats": [
+            "hotels"
+          ]
         }
       ],
       "changelog": [
@@ -2452,7 +2579,7 @@
           "text": "Since June 4, 2026: a second free checked bag on Delta-operated domestic flights."
         }
       ],
-      "version": "2026-11-16",
+      "version": "2027-01-01",
       "presetId": "delta_platinum",
       "issuer": "American Express",
       "name": "Delta SkyMiles Platinum American Express",
@@ -2463,7 +2590,7 @@
       "base": 1,
       "annualFee": 350,
       "foreignFee": 0,
-      "verified": "2026-11-16"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -2477,7 +2604,7 @@
       ],
       "benefits": [
         {
-          "text": "Delta Sky Club access",
+          "text": "Delta Sky Club access: 15 visits a year, unlimited after $75,000 in yearly spend",
           "cats": [
             "m:delta"
           ]
@@ -2487,6 +2614,24 @@
           "cats": [
             "m:delta"
           ]
+        },
+        {
+          "text": "Up to $10/month rideshare credit (enrollment required)",
+          "cats": [
+            "rideshare"
+          ]
+        },
+        {
+          "text": "Up to $20/month Resy dining credit (enrollment required)",
+          "cats": [
+            "dining"
+          ]
+        },
+        {
+          "text": "Up to $200/yr credit on Delta Stays bookings",
+          "cats": [
+            "hotels"
+          ]
         }
       ],
       "changelog": [
@@ -2495,7 +2640,7 @@
           "text": "Since June 4, 2026: free first and second checked bags on Delta-operated domestic flights."
         }
       ],
-      "version": "2026-11-16",
+      "version": "2027-01-01",
       "presetId": "delta_reserve",
       "issuer": "American Express",
       "name": "Delta SkyMiles Reserve American Express",
@@ -2506,7 +2651,7 @@
       "base": 1,
       "annualFee": 650,
       "foreignFee": 0,
-      "verified": "2026-11-16"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -2523,9 +2668,30 @@
           "rate": 3
         }
       ],
-      "benefits": [],
+      "benefits": [
+        {
+          "text": "10x on hotels, car rentals and attractions booked through Citi Travel",
+          "cats": [
+            "hotels",
+            "car_rental"
+          ]
+        },
+        {
+          "text": "$100 off one hotel stay of $500+ a year booked through Citi Travel",
+          "cats": [
+            "hotels"
+          ]
+        },
+        {
+          "text": "Trip delay, trip cancellation, lost luggage and rental car coverage",
+          "cats": [
+            "airfare",
+            "car_rental"
+          ]
+        }
+      ],
       "changelog": [],
-      "version": "2026-10-13",
+      "version": "2027-01-01",
       "presetId": "citi_strata_premier",
       "issuer": "Citi",
       "name": "Citi Strata Premier",
@@ -2536,7 +2702,7 @@
       "base": 1,
       "annualFee": 95,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -2620,6 +2786,12 @@
             "airfare",
             "car_rental"
           ]
+        },
+        {
+          "text": "Free annual Walmart+ membership (primary cardmember, enrollment required; from Jan 24, 2027 for existing cardholders)",
+          "cats": [
+            "walmart"
+          ]
         }
       ],
       "changelog": [
@@ -2632,7 +2804,7 @@
           "text": "Refresh takes effect Jan 24, 2027 (now for new cardholders): 2x also on streaming, rideshare/taxis/transit and EV charging; 3x on AAdvantage Hotels and Cars bookings. Adds a $100/yr inflight credit (replacing the 25% inflight discount), a Global Entry/TSA PreCheck credit and travel protections."
         }
       ],
-      "version": "2026-12-16",
+      "version": "2027-01-01",
       "presetId": "aa_platinum_select",
       "issuer": "Citi",
       "name": "Citi AAdvantage Platinum Select",
@@ -2643,7 +2815,7 @@
       "base": 1,
       "annualFee": 150,
       "foreignFee": 0,
-      "verified": "2026-12-16"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -2662,10 +2834,17 @@
           "cats": [
             "travel_other"
           ]
+        },
+        {
+          "text": "$50 experience credit on Lifestyle Collection hotel stays booked through Capital One Travel",
+          "cats": [
+            "m:capital_one_travel_portal",
+            "hotels"
+          ]
         }
       ],
       "changelog": [],
-      "version": "2026-10-13",
+      "version": "2027-01-01",
       "presetId": "venture",
       "issuer": "Capital One",
       "name": "Capital One Venture",
@@ -2676,7 +2855,7 @@
       "base": 2,
       "annualFee": 95,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -2706,10 +2885,26 @@
     },
     {
       "type": "credit",
-      "rules": [],
-      "benefits": [],
+      "rules": [
+        {
+          "cats": [
+            "m:capital_one_travel_portal"
+          ],
+          "rate": 5,
+          "label": "Hotels, vacation rentals & rental cars via Capital One Travel"
+        }
+      ],
+      "benefits": [
+        {
+          "text": "If Capital One moved your card to the Discover network: 3% on groceries and gas. Edit the card if that's you.",
+          "cats": [
+            "groceries",
+            "gas"
+          ]
+        }
+      ],
       "changelog": [],
-      "version": "2026-10-13",
+      "version": "2027-01-01",
       "presetId": "quicksilverone",
       "issuer": "Capital One",
       "name": "Capital One QuicksilverOne",
@@ -2720,14 +2915,26 @@
       "base": 1.5,
       "annualFee": 39,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
-      "rules": [],
-      "benefits": [],
+      "rules": [
+        {
+          "cats": [
+            "m:capital_one_travel_portal"
+          ],
+          "rate": 5,
+          "label": "Hotels, vacation rentals & rental cars via Capital One Business Travel"
+        }
+      ],
+      "benefits": [
+        {
+          "text": "$150 annual fee refunded every year you spend at least $150,000"
+        }
+      ],
       "changelog": [],
-      "version": "2026-10-13",
+      "version": "2027-01-01",
       "presetId": "spark_cash_plus",
       "issuer": "Capital One",
       "name": "Capital One Spark Cash Plus",
@@ -2738,7 +2945,7 @@
       "base": 2,
       "annualFee": 150,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -2856,10 +3063,16 @@
           "cats": [
             "utilities"
           ]
+        },
+        {
+          "text": "$50 statement credit each year on an airline purchase of $50 or more",
+          "cats": [
+            "airfare"
+          ]
         }
       ],
       "changelog": [],
-      "version": "2026-10-13",
+      "version": "2027-01-01",
       "presetId": "wf_autograph_journey",
       "issuer": "Wells Fargo",
       "name": "Wells Fargo Autograph Journey",
@@ -2870,7 +3083,7 @@
       "base": 1,
       "annualFee": 95,
       "foreignFee": 0,
-      "verified": "2026-10-16"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -2895,9 +3108,16 @@
           "rate": 2
         }
       ],
-      "benefits": [],
+      "benefits": [
+        {
+          "text": "$15 credit after 11 consecutive months of streaming service purchases",
+          "cats": [
+            "streaming"
+          ]
+        }
+      ],
       "changelog": [],
-      "version": "2026-10-28.1",
+      "version": "2027-01-01",
       "presetId": "usbank_altitude_go",
       "issuer": "U.S. Bank",
       "name": "U.S. Bank Altitude Go",
@@ -2908,7 +3128,7 @@
       "base": 1,
       "annualFee": 0,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -2925,9 +3145,21 @@
           }
         }
       ],
-      "benefits": [],
-      "changelog": [],
-      "version": "2026-11-16",
+      "benefits": [
+        {
+          "text": "Once your account moves to Capital One: 5% on hotels, vacation rentals and rental cars booked through Capital One Travel",
+          "cats": [
+            "m:capital_one_travel_portal"
+          ]
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2027-01-01",
+          "text": "Discover card accounts are moving to Capital One in waves (the next is Jan 18, 2027). Once yours moves, you also earn 5% on hotels, vacation rentals and rental cars booked through Capital One Travel. Other rates stay the same."
+        }
+      ],
+      "version": "2027-01-01",
       "presetId": "discover_chrome",
       "issuer": "Discover",
       "name": "Discover it Chrome",
@@ -2938,7 +3170,7 @@
       "base": 1,
       "annualFee": 0,
       "foreignFee": 0,
-      "verified": "2026-11-16"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -2981,10 +3213,25 @@
           "cats": [
             "m:jetblue"
           ]
+        },
+        {
+          "text": "$100 yearly statement credit on a JetBlue Vacations package of $100 or more",
+          "cats": [
+            "m:jetblue"
+          ]
+        },
+        {
+          "text": "50% back on eligible JetBlue inflight purchases",
+          "cats": [
+            "m:jetblue"
+          ]
+        },
+        {
+          "text": "5,000 points each account anniversary, and 10% of redeemed points back"
         }
       ],
       "changelog": [],
-      "version": "2026-10-13",
+      "version": "2027-01-01",
       "presetId": "jetblue_plus",
       "issuer": "Barclays",
       "name": "JetBlue Plus Card",
@@ -2995,7 +3242,7 @@
       "base": 1,
       "annualFee": 99,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -3014,7 +3261,7 @@
           "text": "Barclays stopped issuing American Airlines cards. Aviator Red accounts became the Citi AAdvantage Platinum Select on Apr 24, 2026."
         }
       ],
-      "version": "2026-10-28.1",
+      "version": "2027-01-01",
       "presetId": "aa_aviator_red",
       "issuer": "Barclays",
       "name": "AAdvantage Aviator Red",
@@ -3025,8 +3272,8 @@
       "base": 1,
       "annualFee": 99,
       "foreignFee": 0,
-      "discontinued": "2026-04-24",
-      "verified": "2026-10-28"
+      "discontinued": "2025-09-30",
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -3090,7 +3337,7 @@
       ],
       "benefits": [],
       "changelog": [],
-      "version": "2026-10-13",
+      "version": "2027-01-01",
       "presetId": "paypal_cashback_mc",
       "issuer": "Synchrony (PayPal)",
       "name": "PayPal Cashback Mastercard",
@@ -3100,8 +3347,8 @@
       "color": "#003087",
       "base": 1.5,
       "annualFee": 0,
-      "foreignFee": 0,
-      "verified": "2026-10-28"
+      "foreignFee": 3,
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -3168,15 +3415,21 @@
         },
         {
           "cats": [
-            "dining",
-            "@travel"
+            "dining"
           ],
           "rate": 3
         }
       ],
-      "benefits": [],
+      "benefits": [
+        {
+          "text": "Plus members earn 3% at Sam's Club (Club members 1%)",
+          "cats": [
+            "wholesale"
+          ]
+        }
+      ],
       "changelog": [],
-      "version": "2026-10-13",
+      "version": "2027-01-01",
       "presetId": "sams_club_mc",
       "issuer": "Synchrony",
       "name": "Sam's Club Mastercard",
@@ -3187,7 +3440,7 @@
       "base": 1,
       "annualFee": 0,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -3266,10 +3519,21 @@
       "benefits": [
         {
           "text": "2% when deposited into an eligible Fidelity account"
+        },
+        {
+          "text": "Up to $2,500 emergency medical/dental coverage on trips booked with the card ($50 deductible)",
+          "cats": [
+            "airfare"
+          ]
         }
       ],
-      "changelog": [],
-      "version": "2026-12-16",
+      "changelog": [
+        {
+          "date": "2027-01-01",
+          "text": "From Jan 1, 2027: adds up to $2,500 of emergency medical/dental coverage on trips booked with the card. Purchase security and lost luggage coverage have ended."
+        }
+      ],
+      "version": "2027-01-01",
       "presetId": "fidelity_visa",
       "issuer": "Fidelity (Elan)",
       "name": "Fidelity Rewards Visa",
@@ -3280,7 +3544,7 @@
       "base": 2,
       "annualFee": 0,
       "foreignFee": 0,
-      "verified": "2026-12-16"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -3379,10 +3643,18 @@
       "benefits": [
         {
           "text": "Merchant cash-back offers you activate in the Venmo app (up to 15% at select retailers). Add current offers with Edit → Bonus category."
+        },
+        {
+          "text": "Venmo Stash (enroll in the app): 1% back at Stash brands plus your pick of Amazon, Walmart or Target; 2% once you spend $250/month, 5% at $1,500/month. Max $100 back per month.",
+          "cats": [
+            "amazon",
+            "walmart",
+            "target"
+          ]
         }
       ],
       "changelog": [],
-      "version": "2026-10-13",
+      "version": "2027-01-01",
       "presetId": "venmo_debit",
       "issuer": "PayPal (Venmo)",
       "name": "Venmo Debit Mastercard",
@@ -3393,23 +3665,27 @@
       "base": 0,
       "annualFee": 0,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "debit",
       "rules": [],
       "benefits": [
         {
-          "text": "1% cash back on up to $3,000 of debit purchases each month"
+          "text": "1% cash back on up to $3,000 of debit purchases each month (ends Jan 24, 2027, when accounts move to Capital One)"
         }
       ],
       "changelog": [
         {
           "date": "2026-10-28",
           "text": "Discover no longer opens new checking accounts (new customers are sent to Capital One). Existing cards keep working."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Discover checking accounts become Capital One 360 Checking on Jan 24, 2027, and the 1% debit cash back ends then. You get a one-time deposit equal to your rewards from the previous 12 months."
         }
       ],
-      "version": "2026-10-28.1",
+      "version": "2027-01-01",
       "presetId": "discover_debit",
       "issuer": "Discover",
       "name": "Discover Cashback Debit",
@@ -3420,7 +3696,7 @@
       "base": 1,
       "annualFee": 0,
       "discontinued": "2026-06-02",
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -3530,7 +3806,7 @@
       ],
       "benefits": [],
       "changelog": [],
-      "version": "2026-10-28",
+      "version": "2027-01-01",
       "presetId": "united_gateway",
       "issuer": "Chase",
       "name": "United Gateway Card",
@@ -3540,8 +3816,8 @@
       "color": "#1d4f91",
       "base": 1,
       "annualFee": 0,
-      "foreignFee": 3,
-      "verified": "2026-10-28"
+      "foreignFee": 0,
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -3645,14 +3921,31 @@
           }
         }
       ],
-      "benefits": [],
+      "benefits": [
+        {
+          "text": "Free first checked bag on Southwest",
+          "cats": [
+            "m:southwest"
+          ]
+        },
+        {
+          "text": "Earns 1 Tier Qualifying Point per $1 spent toward Southwest status",
+          "cats": [
+            "m:southwest"
+          ]
+        }
+      ],
       "changelog": [
         {
           "date": "2026-10-28",
           "text": "Updated to the current earning rates: 3x on Southwest, 2x on groceries and dining (first $8,000 a year)."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "From Jan 1, 2027, every $1 spent earns 1 Tier Qualifying Point toward Southwest status. Welcome, referral and other card bonus points no longer count toward Companion Pass (welcome bonuses are exempt if you applied by mid-December 2026)."
         }
       ],
-      "version": "2026-10-28.1",
+      "version": "2027-01-01",
       "presetId": "southwest_premier",
       "issuer": "Chase",
       "name": "Southwest Rapid Rewards Premier",
@@ -3663,7 +3956,7 @@
       "base": 1,
       "annualFee": 149,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -3810,6 +4103,12 @@
           "cats": [
             "m:air_canada"
           ]
+        },
+        {
+          "text": "Up to $100 a year in Air Canada credits ($50 per half-year)",
+          "cats": [
+            "m:air_canada"
+          ]
         }
       ],
       "changelog": [
@@ -3818,7 +4117,7 @@
           "text": "Card refreshed in Sept 2026: renamed, annual fee now $195, 3x on Air Canada and travel, 2x on gas. Dining and groceries stay 3x through Dec 31, 2026, then 2x."
         }
       ],
-      "version": "2026-11-16",
+      "version": "2027-01-01",
       "presetId": "aeroplan_card",
       "issuer": "Chase",
       "name": "Chase Air Canada Aeroplan Card",
@@ -3829,7 +4128,7 @@
       "base": 1,
       "annualFee": 195,
       "foreignFee": 0,
-      "verified": "2026-11-16"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -4026,7 +4325,7 @@
       ],
       "benefits": [],
       "changelog": [],
-      "version": "2026-10-28",
+      "version": "2027-01-01",
       "presetId": "disney_inspire",
       "issuer": "Chase",
       "name": "Disney Inspire Visa",
@@ -4036,8 +4335,8 @@
       "color": "#3a1d8f",
       "base": 1,
       "annualFee": 149,
-      "foreignFee": 3,
-      "verified": "2026-10-28"
+      "foreignFee": 0,
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -4069,6 +4368,22 @@
         },
         {
           "text": "Complimentary ZO by Tishman Speyer membership (ZO Clubhouse access)"
+        },
+        {
+          "text": "Up to $300 twice a year Lodging Credit on prepaid Fine Hotels + Resorts, The Hotel Collection or Airbnb Luxe stays via Amex Travel (FHR stays need 2+ nights)",
+          "cats": [
+            "hotels",
+            "m:amex_travel_portal"
+          ]
+        },
+        {
+          "text": "Up to $10/month U.S. wireless credit (enrollment required; from Feb 17, 2027 only at named carriers such as Verizon, AT&T, T-Mobile, Spectrum Mobile and Mint Mobile)",
+          "cats": [
+            "utilities"
+          ]
+        },
+        {
+          "text": "From Feb 17, 2027: 2x on shipping only when bought directly from UPS, FedEx, USPS, DHL, Auctane, Worldwide Express or Old Dominion"
         }
       ],
       "changelog": [
@@ -4079,9 +4394,13 @@
         {
           "date": "2026-11-16",
           "text": "New Oct 22, 2026: complimentary ZO by Tishman Speyer membership (ZO Clubhouse access)."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "From Jan 1, 2027, Fine Hotels + Resorts stays need 2 nights for the hotel credit. From Feb 17, 2027, the $10/month wireless credit works only at named carriers, and 2x on shipping counts only when bought directly from named shippers such as UPS, FedEx, USPS and DHL."
         }
       ],
-      "version": "2026-11-16",
+      "version": "2027-01-01",
       "presetId": "amex_business_platinum",
       "issuer": "American Express",
       "name": "Amex Business Platinum",
@@ -4092,7 +4411,7 @@
       "base": 1,
       "annualFee": 895,
       "foreignFee": 0,
-      "verified": "2026-11-16"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -4148,15 +4467,25 @@
       "benefits": [
         {
           "text": "From Feb 17, 2027: 4x on advertising only when bought directly from Meta, Google, Amazon, Microsoft, GoDaddy or Yelp; 4x on wireless only at named carriers"
+        },
+        {
+          "text": "Up to $20/month credit at Grubhub, office supply stores and UPS.com shipping (enrollment required)",
+          "cats": [
+            "office_supply"
+          ]
         }
       ],
       "changelog": [
         {
           "date": "2026-12-16",
           "text": "From Feb 17, 2027, the 4x advertising category counts only ads bought directly from Meta, Google, Amazon, Microsoft, GoDaddy or Yelp, and 4x wireless counts only at named carriers. Other categories and the $150k cap are unchanged."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Since Oct 1, 2026, the $20/month credit covers UPS.com shipping instead of FedEx, alongside Grubhub and office supply stores."
         }
       ],
-      "version": "2026-12-16",
+      "version": "2027-01-01",
       "presetId": "amex_business_gold",
       "issuer": "American Express",
       "name": "Amex Business Gold",
@@ -4167,7 +4496,7 @@
       "base": 1,
       "annualFee": 375,
       "foreignFee": 0,
-      "verified": "2026-12-16"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -4351,10 +4680,17 @@
       "benefits": [
         {
           "text": "Requires a Business Prime membership (without it, Amazon purchases earn 3%)"
+        },
+        {
+          "text": "5% on prepaid travel booked through the U.S. Bank Travel Center (3% without Prime)",
+          "cats": [
+            "hotels",
+            "car_rental"
+          ]
         }
       ],
       "changelog": [],
-      "version": "2026-11-16",
+      "version": "2027-01-01",
       "presetId": "prime_business_usbank",
       "issuer": "U.S. Bank",
       "name": "Prime Business Card",
@@ -4365,7 +4701,7 @@
       "base": 1,
       "annualFee": 0,
       "foreignFee": 0,
-      "verified": "2026-11-16"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -4445,10 +4781,34 @@
           "cats": [
             "dining"
           ]
+        },
+        {
+          "text": "Up to $300/yr off one hotel stay of 2+ nights booked through Citi Travel",
+          "cats": [
+            "hotels"
+          ]
+        },
+        {
+          "text": "Up to $200/yr Blacklane credit ($100 per half-year)",
+          "cats": [
+            "rideshare"
+          ]
+        },
+        {
+          "text": "4 Admirals Club passes a year",
+          "cats": [
+            "m:american_airlines"
+          ]
+        },
+        {
+          "text": "Up to $120 Global Entry / TSA PreCheck credit every 4 years",
+          "cats": [
+            "travel_other"
+          ]
         }
       ],
       "changelog": [],
-      "version": "2026-10-28",
+      "version": "2027-01-01",
       "presetId": "citi_strata_elite",
       "issuer": "Citi",
       "name": "Citi Strata Elite",
@@ -4459,7 +4819,7 @@
       "base": 1.5,
       "annualFee": 595,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -4527,9 +4887,16 @@
           "rate": 2
         }
       ],
-      "benefits": [],
+      "benefits": [
+        {
+          "text": "25% off inflight food and drinks on American",
+          "cats": [
+            "m:american_airlines"
+          ]
+        }
+      ],
       "changelog": [],
-      "version": "2026-10-28",
+      "version": "2027-01-01",
       "presetId": "aa_mileup",
       "issuer": "Citi",
       "name": "Citi AAdvantage MileUp",
@@ -4540,7 +4907,7 @@
       "base": 1,
       "annualFee": 0,
       "foreignFee": 3,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -4598,10 +4965,18 @@
     },
     {
       "type": "credit",
-      "rules": [],
+      "rules": [
+        {
+          "cats": [
+            "m:capital_one_travel_portal"
+          ],
+          "rate": 5,
+          "label": "Hotels & rental cars via Capital One Business Travel"
+        }
+      ],
       "benefits": [],
       "changelog": [],
-      "version": "2026-10-28",
+      "version": "2027-01-01",
       "presetId": "spark_cash_select",
       "issuer": "Capital One",
       "name": "Capital One Spark Cash Select",
@@ -4612,7 +4987,7 @@
       "base": 1.5,
       "annualFee": 0,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -4673,9 +5048,42 @@
           "rate": 2
         }
       ],
-      "benefits": [],
+      "benefits": [
+        {
+          "text": "Up to $300/yr airline incidental credit (bag fees, seat upgrades, lounges)",
+          "cats": [
+            "airfare"
+          ]
+        },
+        {
+          "text": "Up to $150/yr lifestyle credit (rideshare, food delivery, streaming, fitness)",
+          "cats": [
+            "rideshare",
+            "streaming",
+            "fitness"
+          ]
+        },
+        {
+          "text": "Priority Pass Select lounge membership",
+          "cats": [
+            "airfare"
+          ]
+        },
+        {
+          "text": "Up to $120 TSA PreCheck / Global Entry credit every 4 years",
+          "cats": [
+            "travel_other"
+          ]
+        },
+        {
+          "text": "20% off airfare paid with points via the Bank of America Travel Center",
+          "cats": [
+            "airfare"
+          ]
+        }
+      ],
       "changelog": [],
-      "version": "2026-10-28",
+      "version": "2027-01-01",
       "presetId": "bofa_premium_elite",
       "issuer": "Bank of America",
       "name": "BofA Premium Rewards Elite",
@@ -4686,7 +5094,7 @@
       "base": 1.5,
       "annualFee": 550,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -4706,10 +5114,16 @@
         },
         {
           "text": "10% points bonus with an eligible Bank of America account"
+        },
+        {
+          "text": "8 Alaska Lounge passes a year (2 per quarter)",
+          "cats": [
+            "m:alaska_airlines"
+          ]
         }
       ],
       "changelog": [],
-      "version": "2026-10-28",
+      "version": "2027-01-01",
       "presetId": "atmos_summit",
       "issuer": "Bank of America",
       "name": "Atmos Rewards Summit Visa Infinite (Alaska/Hawaiian)",
@@ -4720,7 +5134,7 @@
       "base": 1,
       "annualFee": 395,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -4801,9 +5215,29 @@
           "rate": 2
         }
       ],
-      "benefits": [],
+      "benefits": [
+        {
+          "text": "5x on prepaid hotels and car rentals booked through the U.S. Bank Travel Center",
+          "cats": [
+            "hotels",
+            "car_rental"
+          ]
+        },
+        {
+          "text": "Priority Pass Select with 4 free lounge visits a year",
+          "cats": [
+            "airfare"
+          ]
+        },
+        {
+          "text": "Up to $100 credit every 4 years for TSA PreCheck or Global Entry",
+          "cats": [
+            "travel_other"
+          ]
+        }
+      ],
       "changelog": [],
-      "version": "2026-10-28",
+      "version": "2027-01-01",
       "presetId": "usbank_altitude_connect",
       "issuer": "U.S. Bank",
       "name": "U.S. Bank Altitude Connect",
@@ -4814,7 +5248,7 @@
       "base": 1,
       "annualFee": 0,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -5050,7 +5484,8 @@
       "rules": [
         {
           "cats": [
-            "amazon"
+            "amazon",
+            "whole_foods"
           ],
           "rate": 5,
           "label": "With Prime"
@@ -5058,11 +5493,11 @@
       ],
       "benefits": [
         {
-          "text": "Only works at Amazon"
+          "text": "Works only at Amazon and participating Whole Foods stores (in store, pay with the Amazon In-Store Code)"
         }
       ],
       "changelog": [],
-      "version": "2026-10-28",
+      "version": "2027-01-01",
       "presetId": "amazon_store_card",
       "issuer": "Synchrony",
       "name": "Amazon Store Card",
@@ -5072,7 +5507,7 @@
       "color": "#ff9900",
       "base": 0,
       "annualFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -5141,7 +5576,7 @@
       ],
       "benefits": [],
       "changelog": [],
-      "version": "2026-10-28",
+      "version": "2027-01-01",
       "presetId": "onepay_cashrewards",
       "issuer": "Synchrony (OnePay)",
       "name": "OnePay CashRewards Card (Walmart)",
@@ -5151,7 +5586,8 @@
       "color": "#0071ce",
       "base": 1.5,
       "annualFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01",
+      "foreignFee": 0
     },
     {
       "type": "credit",
@@ -5169,9 +5605,13 @@
         {
           "date": "2026-12-16",
           "text": "Bilt Cash now expires 12 months after it is earned (from Oct 27, 2026). The 4% Bilt Cash earn ends for cards applied for after Dec 31, 2026. Points earn rates are unchanged."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Existing cardholders also lose the 4% Bilt Cash at their first card anniversary in 2027, unless they opt out in the Bilt app first. From Jan 1, 2027, Bilt Cash can be used for hotels only twice a year."
         }
       ],
-      "version": "2026-12-16",
+      "version": "2027-01-01",
       "presetId": "bilt_blue",
       "issuer": "Bilt (Cardless)",
       "name": "Bilt Blue Card",
@@ -5182,7 +5622,7 @@
       "base": 1,
       "annualFee": 0,
       "foreignFee": 0,
-      "verified": "2026-12-16"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -5214,7 +5654,7 @@
       ],
       "benefits": [
         {
-          "text": "$100 a year in Bilt Cash at each account anniversary (replaces the $100 hotel credit from Jan 15, 2027)",
+          "text": "$100 a year in Bilt Cash at each account anniversary (replaces the $100 hotel credit from your first anniversary in 2027, unless you opt out)",
           "cats": [
             "hotels"
           ]
@@ -5224,9 +5664,13 @@
         {
           "date": "2026-12-16",
           "text": "From Jan 15, 2027 the $100 annual hotel credit becomes $100 in Bilt Cash each year at your account anniversary (you can opt out). Bilt Cash now expires 12 months after it is earned (from Oct 27, 2026). The 4% Bilt Cash earn ends for cards applied for after Dec 31, 2026. Points earn rates are unchanged."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "The $100 hotel credit changes to Bilt Cash at your first card anniversary in 2027, not on Jan 15 as we said before. Existing cardholders also lose the 4% Bilt Cash at their first card anniversary in 2027, unless they opt out in the Bilt app first. From Jan 1, 2027, Bilt Cash can be used for hotels only twice a year."
         }
       ],
-      "version": "2026-12-16",
+      "version": "2027-01-01",
       "presetId": "bilt_obsidian",
       "issuer": "Bilt (Cardless)",
       "name": "Bilt Obsidian Card",
@@ -5237,7 +5681,7 @@
       "base": 1,
       "annualFee": 95,
       "foreignFee": 0,
-      "verified": "2026-12-16"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -5262,9 +5706,13 @@
         {
           "date": "2026-12-16",
           "text": "In 2027 the $200 Bilt Cash and $400 hotel credits merge into one $600 Bilt Cash credit paid at your account anniversary (you can opt out). Bilt Cash now expires 12 months after it is earned (from Oct 27, 2026). The 4% Bilt Cash earn ends for cards applied for after Dec 31, 2026. Points earn rates are unchanged."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Existing cardholders also lose the 4% Bilt Cash at their first card anniversary in 2027, unless they opt out in the Bilt app first. From Jan 1, 2027, Bilt Cash can be used for hotels only twice a year."
         }
       ],
-      "version": "2026-12-16",
+      "version": "2027-01-01",
       "presetId": "bilt_palladium",
       "issuer": "Bilt (Cardless)",
       "name": "Bilt Palladium Card",
@@ -5275,7 +5723,7 @@
       "base": 2,
       "annualFee": 495,
       "foreignFee": 0,
-      "verified": "2026-12-16"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -5293,9 +5741,10 @@
       ],
       "benefits": [
         {
-          "text": "10% on hotels and 5% on flights booked through Robinhood travel",
+          "text": "10% on hotels and rental cars, 5% on flights booked through Robinhood travel",
           "cats": [
             "hotels",
+            "car_rental",
             "airfare"
           ]
         },
@@ -5305,10 +5754,16 @@
             "dining",
             "m:doordash"
           ]
+        },
+        {
+          "text": "Up to $300/yr in flight credits",
+          "cats": [
+            "airfare"
+          ]
         }
       ],
       "changelog": [],
-      "version": "2026-10-28",
+      "version": "2027-01-01",
       "presetId": "robinhood_platinum",
       "issuer": "Robinhood",
       "name": "Robinhood Platinum Card",
@@ -5319,7 +5774,7 @@
       "base": 1,
       "annualFee": 695,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -5446,14 +5901,27 @@
     },
     {
       "type": "credit",
-      "rules": [],
+      "rules": [
+        {
+          "cats": [
+            "dining"
+          ],
+          "rate": 3
+        },
+        {
+          "cats": [
+            "groceries"
+          ],
+          "rate": 2
+        }
+      ],
       "benefits": [
         {
           "text": "SoFi Plus members earn more (3.3% dining, 2.2% groceries, 1.1% else). Edit the card if that's you."
         }
       ],
       "changelog": [],
-      "version": "2026-10-28.1",
+      "version": "2027-01-01",
       "presetId": "sofi_everyday_cash",
       "issuer": "SoFi",
       "name": "SoFi Everyday Cash Rewards",
@@ -5461,10 +5929,10 @@
       "network": "mastercard",
       "currency": "cash",
       "color": "#00a2c7",
-      "base": 1.5,
+      "base": 1,
       "annualFee": 0,
       "foreignFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -5489,11 +5957,11 @@
       "rules": [],
       "benefits": [
         {
-          "text": "Cash back depends on your plan: 1.5% with daily repayment, up to 2% with Rho Platinum. Edit the base rate to match yours."
+          "text": "Cash back depends on your plan: up to 1.25% on Daily Terms, 1% on Monthly Terms, more with Rho Platinum (up to 2%). Edit the base rate to match yours."
         }
       ],
       "changelog": [],
-      "version": "2026-10-28.1",
+      "version": "2027-01-01",
       "presetId": "rho_corporate",
       "issuer": "Rho",
       "name": "Rho Corporate Card",
@@ -5501,9 +5969,9 @@
       "network": "visa",
       "currency": "cash",
       "color": "#3a2fd6",
-      "base": 1.5,
+      "base": 1.25,
       "annualFee": 0,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -5742,18 +6210,18 @@
       "rules": [],
       "benefits": [],
       "changelog": [],
-      "version": "2026-10-28",
+      "version": "2027-01-01",
       "presetId": "wf_signify_business",
       "issuer": "Wells Fargo",
       "name": "Wells Fargo Signify Business Cash",
       "short": "Signify Biz",
-      "network": "visa",
+      "network": "mastercard",
       "currency": "cash",
       "color": "#b31b22",
       "base": 2,
       "annualFee": 0,
       "foreignFee": 3,
-      "verified": "2026-10-28"
+      "verified": "2027-01-01"
     },
     {
       "type": "credit",
@@ -5921,6 +6389,69 @@
       "annualFee": 95,
       "foreignFee": 0,
       "verified": "2026-12-16"
+    },
+    {
+      "type": "credit",
+      "rules": [
+        {
+          "cats": [
+            "m:ihg"
+          ],
+          "rate": 12
+        },
+        {
+          "cats": [
+            "dining",
+            "@travel"
+          ],
+          "rate": 6
+        }
+      ],
+      "benefits": [
+        {
+          "text": "Anniversary free night each year (up to 60,000 points)",
+          "cats": [
+            "m:ihg"
+          ]
+        },
+        {
+          "text": "$75 IHG food and beverage reward each quarter",
+          "cats": [
+            "m:ihg"
+          ]
+        },
+        {
+          "text": "$200 airline credit each calendar year after one airline purchase over $250",
+          "cats": [
+            "airfare"
+          ]
+        },
+        {
+          "text": "Automatic IHG Platinum Elite status and 20 Elite Night Credits each year",
+          "cats": [
+            "m:ihg"
+          ]
+        },
+        {
+          "text": "4th reward night free on award stays of 4+ nights",
+          "cats": [
+            "m:ihg"
+          ]
+        }
+      ],
+      "changelog": [],
+      "version": "2027-01-01",
+      "presetId": "ihg_premier_select",
+      "issuer": "Chase",
+      "name": "IHG One Rewards Premier Select",
+      "short": "IHG Premier Select",
+      "network": "mastercard",
+      "currency": "ihg",
+      "color": "#123f30",
+      "base": 3,
+      "annualFee": 350,
+      "foreignFee": 0,
+      "verified": "2027-01-01"
     }
   ]
 }
